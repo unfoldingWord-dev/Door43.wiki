@@ -19,7 +19,7 @@ echo "installing prerequisites"
 sudo yum -y install epel-release || die "yum install failed with status $?"
 sudo yum -y install haskell-platform perl-Digest-MD5 || die "yum install failed with status $?"
 # create an install dir 
-echo "creating an installation files dir at /usr/local/src/pandoc_$now"
+echo "creating an installation files dir at /usr/local/src/pandoc_$NOW"
 sudo mkdir /usr/local/src/pandoc_$NOW || die "mkdir failed with status $?"
 sudo chown $USER:$USER /usr/local/src/pandoc_$NOW 
 cd /usr/local/src/pandoc_$NOW
