@@ -24,7 +24,7 @@ sudo mkdir /usr/local/src/pandoc_$NOW || die "mkdir failed with status $?"
 sudo chown $USER:$USER /usr/local/src/pandoc_$NOW 
 cd /usr/local/src/pandoc_$NOW
 echo "fixing up cabal config file"
-export "HOME=/home/kena" && cabal update || die "cabal update failed with status $?"
+export "HOME=/home/$USER" && cabal update || die "cabal update failed with status $?"
 sed -i 's/-- user-install: True/user-install: False/g' /home/$USER/.cabal/config || die "sed 1 failed with status $?"
 sed -i 's/-- root-cmd:/root-cmd: sudo/g' /home/$USER/.cabal/config || die "sed 2 failed with status $?"
 sed -i 's/-- prefix: \/usr\/local/ prefix: \/usr\/local/g' /home/$USER/.cabal/config || die "sed 3 failed with status $?"
