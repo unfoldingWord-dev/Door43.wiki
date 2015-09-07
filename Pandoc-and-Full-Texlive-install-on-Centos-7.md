@@ -1,3 +1,4 @@
+```
 #!/bin/bash
 # 2015 Ken A. 
 # run as a normal user with sudo permissions
@@ -43,3 +44,6 @@ echo " Done "
 echo "   If everything worked, you might want to clean up /usr/local/src/"
 echo "   Various install dirs may be present"
 echo " "
+
+
+```
