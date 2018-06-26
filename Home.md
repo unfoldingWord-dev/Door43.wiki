@@ -1,1 +1,1 @@
-Welcome to the Door43 wiki!
+See documentation at https://forum.ccbt.bible/c/software/developer-info
