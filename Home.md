@@ -1,1 +1,1 @@
-See documentation at https://forum.ccbt.bible/c/software/developer-info
+See documentation at https://forum.door43.org/c/developer-info/12
